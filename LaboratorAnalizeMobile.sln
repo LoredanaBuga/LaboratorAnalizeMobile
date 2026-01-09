@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaboratorAnalizeMobile", "LaboratorAnalizeMobile\LaboratorAnalizeMobile.csproj", "{8A28A8B3-D4C3-4F72-A18E-41AFC6E8B3A4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LaboratorAnalize", "..\LaboratorAnalize\LaboratorAnalize\LaboratorAnalize.csproj", "{7522C8D7-9EAD-DEAC-69AB-C476CAE7144C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -16,6 +18,10 @@ Global
 		{8A28A8B3-D4C3-4F72-A18E-41AFC6E8B3A4}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
 		{8A28A8B3-D4C3-4F72-A18E-41AFC6E8B3A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8A28A8B3-D4C3-4F72-A18E-41AFC6E8B3A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7522C8D7-9EAD-DEAC-69AB-C476CAE7144C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7522C8D7-9EAD-DEAC-69AB-C476CAE7144C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7522C8D7-9EAD-DEAC-69AB-C476CAE7144C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7522C8D7-9EAD-DEAC-69AB-C476CAE7144C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
