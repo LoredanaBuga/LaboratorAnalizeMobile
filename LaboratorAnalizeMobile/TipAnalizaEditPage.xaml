@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratorAnalizeMobile.TipAnalizaEditPage"
+             Title="Tip analiză">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <Label Text="Denumire" />
+            <Entry x:Name="DenumireEntry" Placeholder="ex: Hemoleucogramă" />
+
+            <Label Text="Tip probă" />
+            <Entry x:Name="TipProbaEntry" Placeholder="ex: Sânge" />
+
+            <HorizontalStackLayout Spacing="12">
+                <Label Text="Necesită nemâncat" VerticalOptions="Center" />
+                <Switch x:Name="NemancatSwitch" />
+            </HorizontalStackLayout>
+
+            <Button Text="Salvează" Clicked="OnSaveClicked" />
+            <Button x:Name="DeleteButton" Text="Șterge" Clicked="OnDeleteClicked" />
+            <Button Text="Renunță" Clicked="OnCancelClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

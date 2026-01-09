@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratorAnalizeMobile.PacientEditPage"
+             Title="Pacient">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+        <Label Text="Nume pacient" />
+        <Entry x:Name="NumeEntry" Placeholder="ex: Popescu Ion" />
+
+        <Button Text="Salvează" Clicked="OnSaveClicked" />
+        <Button x:Name="DeleteButton" Text="Șterge" Clicked="OnDeleteClicked" />
+        <Button Text="Renunță" Clicked="OnCancelClicked" />
+    </VerticalStackLayout>
+</ContentPage>

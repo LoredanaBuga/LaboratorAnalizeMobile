@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratorAnalizeMobile.RegisterPage"
+             Title="Înregistrare">
+
+    <VerticalStackLayout Padding="20" Spacing="12">
+
+        <Label Text="Creează cont pacient" FontSize="22" FontAttributes="Bold" HorizontalOptions="Center"/>
+
+        <Entry x:Name="NumeEntry" Placeholder="Nume (ex: Popescu Ion)" />
+        <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email"/>
+        <Entry x:Name="PasswordEntry" Placeholder="Parolă" IsPassword="True"/>
+
+        <Button Text="Creează cont" Clicked="OnCreateClicked"/>
+
+        <Label x:Name="ErrorLabel" TextColor="Red" IsVisible="False"/>
+
+        <Button Text="Înapoi" Clicked="OnBackClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:LaboratorAnalizeMobile.Models"
+             x:Class="LaboratorAnalizeMobile.TipAnalizePage"
+             Title="Meniu principal">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+
+        <!-- Logout -->
+        <Button Text="Logout" Clicked="OnLogoutClicked" />
+
+        <!-- Navigare -->
+        <HorizontalStackLayout Spacing="12">
+            <Button x:Name="PacientiBtn" Text="Pacienți" Clicked="OnGoPacientiClicked" />
+            <Button x:Name="ProgramariBtn" Text="Programări" Clicked="OnGoProgramariClicked" />
+            <Button x:Name="BuletineBtn" Text="Buletine" Clicked="OnGoBuletineClicked" />
+            <Button x:Name="PacheteBtn" Text="Pachete" Clicked="OnGoPacheteClicked" />
+        </HorizontalStackLayout>
+
+        <!-- Admin only -->
+        <Button x:Name="AddTipBtn" Text="Adaugă tip analiză" Clicked="OnAddClicked" />
+
+        <!-- Lista tipuri -->
+        <CollectionView x:Name="TipuriCollection"
+                        SelectionMode="Single"
+                        SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:TipAnaliza">
+                    <VerticalStackLayout Padding="10">
+                        <Label Text="{Binding Denumire}" FontSize="18" />
+                        <Label Text="{Binding TipProba}" FontSize="14" />
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

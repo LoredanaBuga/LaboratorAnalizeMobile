@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratorAnalizeMobile.BuletinEditPage"
+             Title="Buletin analize">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <HorizontalStackLayout Spacing="12">
+                <Label Text="Finalizat" VerticalOptions="Center" />
+                <Switch x:Name="FinalizatSwitch" />
+            </HorizontalStackLayout>
+
+            <CollectionView x:Name="RezultateCollection">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame Padding="10" Margin="0,6" BorderColor="#DDD">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="{Binding DenumireTip}" FontAttributes="Bold" />
+
+                                <Entry Text="{Binding Valoare}" Placeholder="Valoare" />
+                                <Entry Text="{Binding Unitate}" Placeholder="Unitate (ex: mmol/L)" />
+                                <Entry Text="{Binding IntervalRef}" Placeholder="Interval referință (ex: 3.9–5.5)" />
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Button Text="Salvează" Clicked="OnSaveClicked" />
+            <Button Text="Înapoi" Clicked="OnBackClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
